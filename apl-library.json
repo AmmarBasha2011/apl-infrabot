@@ -1,0 +1,20 @@
+{
+  "name": "infrabot",
+  "package": "infrabot",
+  "version": "1.0.0",
+  "title": "مكتبة infrabot للغة APL",
+  "description": "مكتبة infrabot للغة APL. كلمات عربية للغة APL تلف حزمة infrabot.",
+  "entry": "infrabot_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "infrabot"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "infrabot"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-infrabot"
+}
